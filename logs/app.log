@@ -1,0 +1,206 @@
+{"level":"info","message":"🚀 Server running on port 5000","timestamp":"2026-01-20T11:50:48.818Z"}
+{"level":"info","message":"🚀 Server running on port 5000","timestamp":"2026-01-20T11:51:47.911Z"}
+{"level":"info","message":"🚀 Server running on port 5000","timestamp":"2026-01-20T11:58:38.318Z"}
+{"level":"info","message":"🚀 Server running on port 5000","timestamp":"2026-01-20T11:58:48.865Z"}
+{"level":"info","message":"🚀 Server running on port 5000","timestamp":"2026-01-20T11:59:58.194Z"}
+{"level":"info","message":"🚀 Server running on port 5000","timestamp":"2026-01-20T11:59:59.363Z"}
+{"level":"info","message":"🚀 Server running on port 5000","timestamp":"2026-01-20T12:01:06.997Z"}
+{"level":"info","message":"🚀 Server running on port 4000","timestamp":"2026-01-20T12:02:38.812Z"}
+{"level":"info","message":"🚀 Server running on port 4000","timestamp":"2026-01-20T12:02:51.414Z"}
+{"level":"info","message":"🚀 Server running on port 4000","timestamp":"2026-01-20T12:02:52.617Z"}
+{"level":"info","message":"🚀 Server running on port 4000","timestamp":"2026-01-20T12:02:53.561Z"}
+{"level":"info","message":"🚀 Server running on port 4000","timestamp":"2026-01-20T12:03:32.590Z"}
+{"level":"info","message":"🚀 Server running on port 4000","timestamp":"2026-01-20T12:03:33.727Z"}
+{"id":"2","level":"info","message":"Proposal trigger request","timestamp":"2026-01-20T12:03:51.341Z"}
+{"error":{"code":404,"hint":"Click the 'Execute workflow' button on the canvas, then try again. (In test mode, the webhook only works for one call after you click this button)","message":"The requested webhook \"project-analysis\" is not registered."},"level":"error","message":"n8n webhook failed","timestamp":"2026-01-20T12:03:52.589Z"}
+{"error":"Failed to trigger n8n workflow","level":"error","message":"Proposal trigger failed","timestamp":"2026-01-20T12:03:52.591Z"}
+{"id":"2","level":"info","message":"Proposal trigger request","timestamp":"2026-01-20T12:04:04.950Z"}
+{"error":{"code":0,"message":"No Respond to Webhook node found in the workflow"},"level":"error","message":"n8n webhook failed","timestamp":"2026-01-20T12:04:06.911Z"}
+{"error":"Failed to trigger n8n workflow","level":"error","message":"Proposal trigger failed","timestamp":"2026-01-20T12:04:06.914Z"}
+{"id":"2","level":"info","message":"Proposal trigger request","timestamp":"2026-01-20T12:06:07.183Z"}
+{"error":"timeout of 10000ms exceeded","level":"error","message":"n8n webhook failed","timestamp":"2026-01-20T12:06:17.282Z"}
+{"error":"Failed to trigger n8n workflow","level":"error","message":"Proposal trigger failed","timestamp":"2026-01-20T12:06:17.365Z"}
+{"id":"5","level":"info","message":"Proposal trigger request","timestamp":"2026-01-20T12:08:08.453Z"}
+{"id":"5","level":"info","message":"Proposal trigger request","timestamp":"2026-01-20T12:25:14.310Z"}
+{"id":"2","level":"info","message":"Proposal trigger request","timestamp":"2026-01-20T12:25:50.532Z"}
+{"id":"8","level":"info","message":"Proposal trigger request","timestamp":"2026-01-20T12:31:35.327Z"}
+{"id":"8","level":"info","message":"Proposal trigger request","timestamp":"2026-01-20T12:32:42.113Z"}
+{"id":"2","level":"info","message":"Proposal trigger request","timestamp":"2026-01-20T12:33:00.552Z"}
+{"id":"1","level":"info","message":"Proposal trigger request","timestamp":"2026-01-20T12:33:16.811Z"}
+{"error":{"code":404,"hint":"Click the 'Execute workflow' button on the canvas, then try again. (In test mode, the webhook only works for one call after you click this button)","message":"The requested webhook \"project-analysis\" is not registered."},"level":"error","message":"n8n webhook failed","timestamp":"2026-01-20T12:33:18.556Z"}
+{"error":"Failed to trigger n8n workflow","level":"error","message":"Proposal trigger failed","timestamp":"2026-01-20T12:33:18.556Z"}
+{"id":"1","level":"info","message":"Proposal trigger request","timestamp":"2026-01-20T12:33:25.302Z"}
+{"id":"1","level":"info","message":"Proposal trigger request","timestamp":"2026-01-20T12:37:09.095Z"}
+{"error":{"code":404,"hint":"Click the 'Execute workflow' button on the canvas, then try again. (In test mode, the webhook only works for one call after you click this button)","message":"The requested webhook \"project-analysis\" is not registered."},"level":"error","message":"n8n webhook failed","timestamp":"2026-01-20T12:37:10.194Z"}
+{"error":"Failed to trigger n8n workflow","level":"error","message":"Proposal trigger failed","timestamp":"2026-01-20T12:37:10.208Z"}
+{"id":"1","level":"info","message":"Proposal trigger request","timestamp":"2026-01-20T12:37:13.522Z"}
+{"id":"1","level":"info","message":"Proposal trigger request","timestamp":"2026-01-20T12:42:22.443Z"}
+{"id":"10","level":"info","message":"Proposal trigger request","timestamp":"2026-01-20T12:42:44.215Z"}
+{"id":"10","level":"info","message":"Proposal trigger request","timestamp":"2026-01-20T13:01:54.432Z"}
+{"error":{"code":404,"hint":"Click the 'Execute workflow' button on the canvas, then try again. (In test mode, the webhook only works for one call after you click this button)","message":"The requested webhook \"project-analysis\" is not registered."},"level":"error","message":"n8n webhook failed","timestamp":"2026-01-20T13:01:55.698Z"}
+{"error":"Failed to trigger n8n workflow","level":"error","message":"Proposal trigger failed","timestamp":"2026-01-20T13:01:55.744Z"}
+{"id":"10","level":"info","message":"Proposal trigger request","timestamp":"2026-01-20T13:02:05.234Z"}
+{"id":"1","level":"info","message":"Proposal trigger request","timestamp":"2026-01-20T13:02:17.154Z"}
+{"error":{"code":404,"hint":"Click the 'Execute workflow' button on the canvas, then try again. (In test mode, the webhook only works for one call after you click this button)","message":"The requested webhook \"project-analysis\" is not registered."},"level":"error","message":"n8n webhook failed","timestamp":"2026-01-20T13:02:18.845Z"}
+{"error":"Failed to trigger n8n workflow","level":"error","message":"Proposal trigger failed","timestamp":"2026-01-20T13:02:18.851Z"}
+{"id":"1","level":"info","message":"Proposal trigger request","timestamp":"2026-01-20T13:02:22.949Z"}
+{"id":"10","level":"info","message":"Proposal trigger request","timestamp":"2026-01-20T13:14:40.296Z"}
+{"level":"info","message":"🚀 Server running on port 4000","timestamp":"2026-01-21T04:37:56.933Z"}
+{"id":"5","level":"info","message":"Proposal trigger request","timestamp":"2026-01-21T05:11:53.015Z"}
+{"id":"2","level":"info","message":"Proposal trigger request","timestamp":"2026-01-21T05:12:16.742Z"}
+{"error":{"code":404,"hint":"Click the 'Execute workflow' button on the canvas, then try again. (In test mode, the webhook only works for one call after you click this button)","message":"The requested webhook \"project-analysis\" is not registered."},"level":"error","message":"n8n webhook failed","timestamp":"2026-01-21T05:12:17.485Z"}
+{"error":"Failed to trigger n8n workflow","level":"error","message":"Proposal trigger failed","timestamp":"2026-01-21T05:12:17.486Z"}
+{"id":"2","level":"info","message":"Proposal trigger request","timestamp":"2026-01-21T05:12:21.900Z"}
+{"level":"info","message":"🚀 Server running on port 4000","timestamp":"2026-01-21T05:17:13.043Z"}
+{"level":"info","message":"🚀 Server running on port 4000","timestamp":"2026-01-21T05:18:00.902Z"}
+{"id":"2","level":"info","message":"Proposal trigger request","timestamp":"2026-01-21T05:18:06.813Z"}
+{"error":{"code":404,"hint":"Click the 'Execute workflow' button on the canvas, then try again. (In test mode, the webhook only works for one call after you click this button)","message":"The requested webhook \"project-analysis\" is not registered."},"id":"2","level":"error","message":"n8n webhook failed","timestamp":"2026-01-21T05:18:07.898Z"}
+{"error":"Failed to trigger n8n workflow","level":"error","message":"Proposal trigger failed","timestamp":"2026-01-21T05:18:07.901Z"}
+{"id":"2","level":"info","message":"Proposal trigger request","timestamp":"2026-01-21T05:18:16.950Z"}
+{"error":{"code":0,"message":"The execution was cancelled manually"},"id":"2","level":"error","message":"n8n webhook failed","timestamp":"2026-01-21T05:18:56.640Z"}
+{"error":"Failed to trigger n8n workflow","level":"error","message":"Proposal trigger failed","timestamp":"2026-01-21T05:18:56.642Z"}
+{"id":"1","level":"info","message":"Proposal trigger request","timestamp":"2026-01-21T05:27:25.548Z"}
+{"error":{"code":0,"message":"The execution was cancelled manually"},"id":"1","level":"error","message":"n8n webhook failed","timestamp":"2026-01-21T05:27:41.362Z"}
+{"error":"Failed to trigger n8n workflow","level":"error","message":"Proposal trigger failed","timestamp":"2026-01-21T05:27:41.364Z"}
+{"id":"2","level":"info","message":"Proposal trigger request","timestamp":"2026-01-21T05:43:07.517Z"}
+{"error":{"code":404,"hint":"Click the 'Execute workflow' button on the canvas, then try again. (In test mode, the webhook only works for one call after you click this button)","message":"The requested webhook \"project-analysis\" is not registered."},"id":"2","level":"error","message":"n8n webhook failed","timestamp":"2026-01-21T05:43:08.836Z"}
+{"error":"Failed to trigger n8n workflow","level":"error","message":"Proposal trigger failed","timestamp":"2026-01-21T05:43:08.837Z"}
+{"id":"5","level":"info","message":"Proposal trigger request","timestamp":"2026-01-21T05:43:19.052Z"}
+{"id":"5","level":"info","logCount":0,"message":"n8n workflow completed","timestamp":"2026-01-21T05:43:22.819Z"}
+{"id":"5","level":"info","logCount":0,"message":"Proposal workflow completed","timestamp":"2026-01-21T05:43:22.828Z"}
+{"id":"1","level":"info","message":"Proposal trigger request","timestamp":"2026-01-21T05:44:52.094Z"}
+{"error":{"code":0,"message":"The execution was cancelled manually"},"id":"1","level":"error","message":"n8n webhook failed","timestamp":"2026-01-21T05:45:05.850Z"}
+{"error":"Failed to trigger n8n workflow","level":"error","message":"Proposal trigger failed","timestamp":"2026-01-21T05:45:05.852Z"}
+{"id":"5","level":"info","message":"Proposal trigger request","timestamp":"2026-01-21T05:45:27.269Z"}
+{"id":"5","level":"info","logCount":0,"message":"n8n workflow completed","timestamp":"2026-01-21T05:45:30.811Z"}
+{"id":"5","level":"info","logCount":0,"message":"Proposal workflow completed","timestamp":"2026-01-21T05:45:30.811Z"}
+{"id":"1","level":"info","message":"Proposal trigger request","timestamp":"2026-01-21T06:02:20.260Z"}
+{"error":{"code":404,"hint":"Click the 'Execute workflow' button on the canvas, then try again. (In test mode, the webhook only works for one call after you click this button)","message":"The requested webhook \"project-analysis\" is not registered."},"id":"1","level":"error","message":"n8n webhook failed","timestamp":"2026-01-21T06:02:21.184Z"}
+{"error":"Failed to trigger n8n workflow","level":"error","message":"Proposal trigger failed","timestamp":"2026-01-21T06:02:21.185Z"}
+{"id":"1","level":"info","message":"Proposal trigger request","timestamp":"2026-01-21T06:02:30.652Z"}
+{"id":"1","level":"info","logCount":0,"message":"n8n workflow completed","timestamp":"2026-01-21T06:02:39.489Z"}
+{"id":"1","level":"info","logCount":0,"message":"Proposal workflow completed","timestamp":"2026-01-21T06:02:39.489Z"}
+{"level":"info","message":"🚀 Server running on port 4000","timestamp":"2026-01-21T06:38:23.165Z"}
+{"level":"info","message":"🚀 Server running on port 4000","timestamp":"2026-01-21T06:38:41.032Z"}
+{"level":"info","message":"🚀 Server running on port 4000","timestamp":"2026-01-21T06:38:43.782Z"}
+{"level":"info","message":"🚀 Server running on port 4000","timestamp":"2026-01-21T06:38:48.687Z"}
+{"level":"info","message":"🚀 Server running on port 4000","timestamp":"2026-01-21T06:39:10.314Z"}
+{"level":"info","message":"🚀 Server running on port 4000","timestamp":"2026-01-21T06:39:18.107Z"}
+{"level":"info","message":"🚀 Server running on port 4000","timestamp":"2026-01-21T06:40:05.133Z"}
+{"level":"info","message":"🚀 Server running on port 4000","timestamp":"2026-01-21T06:40:11.515Z"}
+{"level":"info","message":"🚀 Server running on port 4000","timestamp":"2026-01-21T06:41:14.933Z"}
+{"level":"info","message":"🚀 Server running on port 4000","timestamp":"2026-01-21T06:41:16.953Z"}
+{"level":"info","message":"🚀 Server running on port 4000","timestamp":"2026-01-21T06:42:22.724Z"}
+{"level":"info","message":"🚀 Server running on port 4000","timestamp":"2026-01-21T06:43:42.699Z"}
+{"level":"info","message":"🚀 Server running on port 4000","timestamp":"2026-01-21T06:45:21.585Z"}
+{"id":"1","level":"info","message":"Proposal trigger request","timestamp":"2026-01-21T06:48:03.319Z"}
+{"error":{"code":404,"hint":"Click the 'Execute workflow' button on the canvas, then try again. (In test mode, the webhook only works for one call after you click this button)","message":"The requested webhook \"project-analysis\" is not registered."},"id":"1","level":"error","message":"n8n webhook failed","timestamp":"2026-01-21T06:48:04.354Z"}
+{"error":"Failed to trigger n8n workflow","level":"error","message":"Proposal trigger failed","timestamp":"2026-01-21T06:48:04.358Z"}
+{"id":"1","level":"info","message":"Proposal trigger request","timestamp":"2026-01-21T06:48:10.684Z"}
+{"id":"1","level":"info","logCount":0,"message":"n8n workflow completed","timestamp":"2026-01-21T06:48:21.570Z"}
+{"executionId":null,"id":"1","level":"info","logCount":0,"message":"Proposal workflow completed","timestamp":"2026-01-21T06:48:21.571Z"}
+{"id":"1","level":"info","message":"Proposal trigger request","timestamp":"2026-01-21T06:52:46.187Z"}
+{"id":"1","level":"info","logCount":0,"message":"n8n workflow completed","timestamp":"2026-01-21T06:52:56.513Z"}
+{"executionId":null,"id":"1","level":"info","logCount":0,"message":"Proposal workflow completed","timestamp":"2026-01-21T06:52:56.514Z"}
+{"id":"1","level":"info","message":"Proposal trigger request","timestamp":"2026-01-21T06:53:26.265Z"}
+{"id":"1","level":"info","logCount":0,"message":"n8n workflow completed","timestamp":"2026-01-21T06:53:36.147Z"}
+{"executionId":null,"id":"1","level":"info","logCount":0,"message":"Proposal workflow completed","timestamp":"2026-01-21T06:53:36.184Z"}
+{"id":"5","level":"info","message":"Proposal trigger request","timestamp":"2026-01-21T06:54:06.562Z"}
+{"id":"5","level":"info","logCount":0,"message":"n8n workflow completed","timestamp":"2026-01-21T06:54:10.434Z"}
+{"executionId":null,"id":"5","level":"info","logCount":0,"message":"Proposal workflow completed","timestamp":"2026-01-21T06:54:10.435Z"}
+{"id":"5","level":"info","message":"Proposal trigger request","timestamp":"2026-01-21T07:08:09.407Z"}
+{"id":"5","level":"info","logCount":0,"message":"n8n workflow completed","timestamp":"2026-01-21T07:08:12.585Z"}
+{"executionId":null,"id":"5","level":"info","logCount":0,"message":"Proposal workflow completed","timestamp":"2026-01-21T07:08:12.586Z"}
+{"id":"5","level":"info","message":"Proposal trigger request","timestamp":"2026-01-21T07:10:36.597Z"}
+{"id":"5","level":"info","logCount":0,"message":"n8n workflow completed","timestamp":"2026-01-21T07:10:40.946Z"}
+{"executionId":null,"id":"5","level":"info","logCount":0,"message":"Proposal workflow completed","timestamp":"2026-01-21T07:10:40.947Z"}
+{"id":"5","level":"info","message":"Proposal trigger request","timestamp":"2026-01-21T07:18:18.520Z"}
+{"id":"5","level":"info","logCount":0,"message":"n8n workflow completed","timestamp":"2026-01-21T07:18:23.089Z"}
+{"executionId":null,"id":"5","level":"info","logCount":0,"message":"Proposal workflow completed","timestamp":"2026-01-21T07:18:23.090Z"}
+{"level":"info","message":"🚀 Server running on port 4000","timestamp":"2026-01-21T07:21:21.205Z"}
+{"id":"5","level":"info","message":"Proposal trigger request","timestamp":"2026-01-21T07:21:38.023Z"}
+{"id":"5","level":"info","logCount":0,"message":"n8n workflow completed","timestamp":"2026-01-21T07:21:41.860Z"}
+{"executionId":null,"id":"5","level":"info","logCount":0,"message":"Proposal workflow completed","timestamp":"2026-01-21T07:21:41.876Z"}
+{"level":"info","message":"🚀 Server running on port 4000","timestamp":"2026-01-21T07:29:21.126Z"}
+{"level":"info","message":"🚀 Server running on port 4000","timestamp":"2026-01-21T07:30:05.763Z"}
+{"id":"5","level":"info","message":"Proposal trigger request","timestamp":"2026-01-21T07:30:19.547Z"}
+{"id":"5","level":"info","logCount":0,"message":"n8n workflow completed","timestamp":"2026-01-21T07:30:26.513Z"}
+{"executionId":null,"id":"5","level":"info","logCount":0,"message":"Proposal workflow completed","timestamp":"2026-01-21T07:30:26.514Z"}
+{"level":"info","message":"🚀 Server running on port 4000","timestamp":"2026-01-21T07:30:48.036Z"}
+{"level":"info","message":"🚀 Server running on port 4000","timestamp":"2026-01-21T07:30:50.722Z"}
+{"level":"info","message":"🚀 Server running on port 4000","timestamp":"2026-01-21T07:30:56.372Z"}
+{"level":"info","message":"🚀 Server running on port 4000","timestamp":"2026-01-21T07:31:00.590Z"}
+{"level":"info","message":"🚀 Server running on port 4000","timestamp":"2026-01-21T07:31:03.789Z"}
+{"level":"info","message":"🚀 Server running on port 4000","timestamp":"2026-01-21T07:31:05.195Z"}
+{"id":"5","level":"info","message":"Proposal trigger request","timestamp":"2026-01-21T07:31:10.771Z"}
+{"error":{"code":404,"hint":"Click the 'Execute workflow' button on the canvas, then try again. (In test mode, the webhook only works for one call after you click this button)","message":"The requested webhook \"project-analysis\" is not registered."},"id":"5","level":"error","message":"n8n webhook failed","timestamp":"2026-01-21T07:31:12.190Z"}
+{"error":"Failed to trigger n8n workflow","level":"error","message":"Proposal trigger failed","timestamp":"2026-01-21T07:31:12.191Z"}
+{"id":"5","level":"info","message":"Proposal trigger request","timestamp":"2026-01-21T07:31:16.701Z"}
+{"id":"5","level":"info","logCount":0,"message":"n8n workflow completed","timestamp":"2026-01-21T07:31:19.705Z"}
+{"executionId":null,"id":"5","level":"info","logCount":0,"message":"Proposal workflow completed","timestamp":"2026-01-21T07:31:19.761Z"}
+{"level":"info","message":"🚀 Server running on port 4000","timestamp":"2026-01-21T07:34:12.185Z"}
+{"level":"info","message":"🚀 Server running on port 4000","timestamp":"2026-01-21T07:34:16.297Z"}
+{"id":"5","level":"info","message":"Proposal trigger request","timestamp":"2026-01-21T07:36:13.461Z"}
+{"id":"5","level":"info","logCount":0,"message":"n8n workflow completed","timestamp":"2026-01-21T07:36:17.644Z"}
+{"executionId":null,"id":"5","level":"info","logCount":0,"message":"Proposal workflow completed","timestamp":"2026-01-21T07:36:17.649Z"}
+{"level":"info","message":"🚀 Server running on port 4000","timestamp":"2026-01-21T07:45:42.180Z"}
+{"level":"info","message":"🚀 Server running on port 4000","timestamp":"2026-01-21T07:45:48.367Z"}
+{"level":"info","message":"🚀 Server running on port 4000","timestamp":"2026-01-21T07:46:07.189Z"}
+{"level":"info","message":"🚀 Server running on port 4000","timestamp":"2026-01-21T07:46:24.733Z"}
+{"id":"5","level":"info","message":"Proposal trigger request","timestamp":"2026-01-21T07:46:33.663Z"}
+{"executionId":null,"id":"5","level":"info","logCount":0,"message":"n8n workflow completed","timestamp":"2026-01-21T07:46:38.083Z"}
+{"executionId":null,"id":"5","level":"info","logCount":0,"message":"Proposal workflow completed","timestamp":"2026-01-21T07:46:38.087Z"}
+{"level":"info","message":"🚀 Server running on port 4000","timestamp":"2026-01-21T07:49:26.042Z"}
+{"level":"info","message":"🚀 Server running on port 4000","timestamp":"2026-01-21T07:49:30.184Z"}
+{"id":"5","level":"info","message":"Proposal trigger request","timestamp":"2026-01-21T07:49:56.120Z"}
+{"executionId":null,"id":"5","level":"info","logCount":0,"message":"n8n workflow completed","timestamp":"2026-01-21T07:50:00.037Z"}
+{"error":"req is not defined","id":"5","level":"error","message":"n8n webhook failed","timestamp":"2026-01-21T07:50:00.043Z"}
+{"error":"Failed to trigger n8n workflow","level":"error","message":"Proposal trigger failed","timestamp":"2026-01-21T07:50:00.044Z"}
+{"level":"info","message":"🚀 Server running on port 4000","timestamp":"2026-01-21T07:50:14.017Z"}
+{"level":"info","message":"🚀 Server running on port 4000","timestamp":"2026-01-21T07:50:15.332Z"}
+{"level":"info","message":"🚀 Server running on port 4000","timestamp":"2026-01-21T07:50:22.603Z"}
+{"level":"info","message":"🚀 Server running on port 4000","timestamp":"2026-01-21T07:50:28.812Z"}
+{"level":"info","message":"🚀 Server running on port 4000","timestamp":"2026-01-21T07:50:31.111Z"}
+{"level":"info","message":"🚀 Server running on port 4000","timestamp":"2026-01-21T07:50:35.760Z"}
+{"level":"info","message":"🚀 Server running on port 4000","timestamp":"2026-01-21T07:50:47.381Z"}
+{"level":"info","message":"🚀 Server running on port 4000","timestamp":"2026-01-21T07:50:52.310Z"}
+{"level":"info","message":"🚀 Server running on port 4000","timestamp":"2026-01-21T07:50:56.189Z"}
+{"level":"info","message":"🚀 Server running on port 4000","timestamp":"2026-01-21T07:50:58.984Z"}
+{"level":"info","message":"🚀 Server running on port 4000","timestamp":"2026-01-21T07:51:02.238Z"}
+{"level":"info","message":"🚀 Server running on port 4000","timestamp":"2026-01-21T07:51:11.733Z"}
+{"level":"info","message":"🚀 Server running on port 4000","timestamp":"2026-01-21T07:51:15.939Z"}
+{"level":"info","message":"🚀 Server running on port 4000","timestamp":"2026-01-21T07:51:20.466Z"}
+{"level":"info","message":"🚀 Server running on port 4000","timestamp":"2026-01-21T07:51:24.439Z"}
+{"level":"info","message":"🚀 Server running on port 4000","timestamp":"2026-01-21T07:51:26.920Z"}
+{"level":"info","message":"🚀 Server running on port 4000","timestamp":"2026-01-21T07:51:29.445Z"}
+{"level":"info","message":"🚀 Server running on port 4000","timestamp":"2026-01-21T07:51:33.383Z"}
+{"level":"info","message":"🚀 Server running on port 4000","timestamp":"2026-01-21T07:51:35.964Z"}
+{"id":"5","level":"info","message":"Proposal trigger request","timestamp":"2026-01-21T07:51:46.164Z"}
+{"executionId":null,"id":"5","level":"info","logCount":0,"message":"n8n workflow completed","timestamp":"2026-01-21T07:51:49.991Z"}
+{"executionId":null,"id":"5","level":"info","logCount":0,"message":"Proposal workflow completed","timestamp":"2026-01-21T07:51:49.992Z"}
+{"level":"info","message":"🚀 Server running on port 4000","timestamp":"2026-01-21T07:52:26.603Z"}
+{"level":"info","message":"🚀 Server running on port 4000","timestamp":"2026-01-21T07:52:35.817Z"}
+{"level":"info","message":"🚀 Server running on port 4000","timestamp":"2026-01-21T07:52:41.021Z"}
+{"level":"info","message":"🚀 Server running on port 4000","timestamp":"2026-01-21T07:52:56.607Z"}
+{"level":"info","message":"🚀 Server running on port 4000","timestamp":"2026-01-21T07:53:01.365Z"}
+{"level":"info","message":"🚀 Server running on port 4000","timestamp":"2026-01-21T07:53:04.196Z"}
+{"level":"info","message":"🚀 Server running on port 4000","timestamp":"2026-01-21T07:53:06.904Z"}
+{"id":"5","level":"info","message":"Proposal trigger request","timestamp":"2026-01-21T07:53:12.813Z"}
+{"executionId":null,"id":"5","level":"info","logCount":0,"message":"n8n workflow completed","timestamp":"2026-01-21T07:53:17.043Z"}
+{"executionId":null,"id":"5","level":"info","logCount":0,"message":"Proposal workflow completed","timestamp":"2026-01-21T07:53:17.046Z"}
+{"level":"info","message":"🚀 Server running on port 4000","timestamp":"2026-01-21T07:53:56.918Z"}
+{"level":"info","message":"🚀 Server running on port 4000","timestamp":"2026-01-21T07:54:01.691Z"}
+{"level":"info","message":"🚀 Server running on port 4000","timestamp":"2026-01-21T07:54:09.704Z"}
+{"id":"5","level":"info","message":"Proposal trigger request","timestamp":"2026-01-21T07:54:12.174Z"}
+{"executionId":null,"id":"5","level":"info","logCount":0,"message":"n8n workflow completed","timestamp":"2026-01-21T07:54:15.712Z"}
+{"executionId":null,"id":"5","level":"info","logCount":0,"message":"Proposal workflow completed","timestamp":"2026-01-21T07:54:15.715Z"}
+{"level":"info","message":"🚀 Server running on port 4000","timestamp":"2026-01-21T07:59:57.464Z"}
+{"id":"5","level":"info","message":"Proposal trigger request","timestamp":"2026-01-21T08:00:08.184Z"}
+{"executionId":null,"id":"5","level":"info","logCount":0,"message":"n8n workflow completed","timestamp":"2026-01-21T08:00:12.875Z"}
+{"executionId":null,"id":"5","level":"info","logCount":0,"message":"Proposal workflow completed","timestamp":"2026-01-21T08:00:12.877Z"}
+{"id":"1","level":"info","message":"Proposal trigger request","timestamp":"2026-01-21T08:06:44.110Z"}
+{"error":{"code":404,"hint":"Click the 'Execute workflow' button on the canvas, then try again. (In test mode, the webhook only works for one call after you click this button)","message":"The requested webhook \"project-analysis\" is not registered."},"id":"1","level":"error","message":"n8n webhook failed","timestamp":"2026-01-21T08:06:45.304Z"}
+{"error":"Failed to trigger n8n workflow","level":"error","message":"Proposal trigger failed","timestamp":"2026-01-21T08:06:45.314Z"}
+{"id":"1","level":"info","message":"Proposal trigger request","timestamp":"2026-01-21T08:06:49.666Z"}
+{"error":"<!DOCTYPE html>\n<!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 7]>    <html class=\"no-js ie7 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 8]>    <html class=\"no-js ie8 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if gt IE 8]><!--> <html class=\"no-js\" lang=\"en-US\"> <!--<![endif]-->\n<head>\n\n\n<title>div-kool-98.app.n8n.cloud | 524: A timeout occurred</title>\n<meta charset=\"UTF-8\" />\n<meta http-equiv=\"Content-Type\" content=\"text/html; charset=UTF-8\" />\n<meta http-equiv=\"X-UA-Compatible\" content=\"IE=Edge\" />\n<meta name=\"robots\" content=\"noindex, nofollow\" />\n<meta name=\"viewport\" content=\"width=device-width,initial-scale=1\" />\n<link rel=\"stylesheet\" id=\"cf_styles-css\" href=\"/cdn-cgi/styles/main.css\" />\n\n\n</head>\n<body>\n<div id=\"cf-wrapper\">\n    <div id=\"cf-error-details\" class=\"p-0\">\n        <header class=\"mx-auto pt-10 lg:pt-6 lg:px-8 w-240 lg:w-full mb-8\">\n            <h1 class=\"inline-block sm:block sm:mb-2 font-light text-60 lg:text-4xl text-black-dark leading-tight mr-2\">\n              <span class=\"inline-block\">A timeout occurred</span>\n              <span class=\"code-label\">Error code 524</span>\n            </h1>\n            <div>\n               Visit <a href=\"https://www.cloudflare.com/5xx-error-landing?utm_source=errorcode_524&utm_campaign=div-kool-98.app.n8n.cloud\" target=\"_blank\" rel=\"noopener noreferrer\">cloudflare.com</a> for more information.\n            </div>\n            <div class=\"mt-3\">2026-01-21 08:08:54 UTC</div>\n        </header>\n        <div class=\"my-8 bg-gradient-gray\">\n            <div class=\"w-240 lg:w-full mx-auto\">\n                <div class=\"clearfix md:px-8\">\n                  \n<div id=\"cf-browser-status\" class=\" relative w-1/3 md:w-full py-15 md:p-0 md:py-8 md:text-left md:border-solid md:border-0 md:border-b md:border-gray-400 overflow-hidden float-left md:float-none text-center\">\n  <div class=\"relative mb-10 md:m-0\">\n    \n    <span class=\"cf-icon-browser block md:hidden h-20 bg-center bg-no-repeat\"></span>\n    <span class=\"cf-icon-ok w-12 h-12 absolute left-1/2 md:left-auto md:right-0 md:top-0 -ml-6 -bottom-4\"></span>\n    \n  </div>\n  <span class=\"md:block w-full truncate\">You</span>\n  <h3 class=\"md:inline-block mt-3 md:mt-0 text-2xl text-gray-600 font-light leading-1.3\">\n    \n    Browser\n    \n  </h3>\n  <span class=\"leading-1.3 text-2xl text-green-success\">Working</span>\n</div>\n\n<div id=\"cf-cloudflare-status\" class=\" relative w-1/3 md:w-full py-15 md:p-0 md:py-8 md:text-left md:border-solid md:border-0 md:border-b md:border-gray-400 overflow-hidden float-left md:float-none text-center\">\n  <div class=\"relative mb-10 md:m-0\">\n    <a href=\"https://www.cloudflare.com/5xx-error-landing?utm_source=errorcode_524&utm_campaign=div-kool-98.app.n8n.cloud\" target=\"_blank\" rel=\"noopener noreferrer\">\n    <span class=\"cf-icon-cloud block md:hidden h-20 bg-center bg-no-repeat\"></span>\n    <span class=\"cf-icon-ok w-12 h-12 absolute left-1/2 md:left-auto md:right-0 md:top-0 -ml-6 -bottom-4\"></span>\n    </a>\n  </div>\n  <span class=\"md:block w-full truncate\">Bangalore</span>\n  <h3 class=\"md:inline-block mt-3 md:mt-0 text-2xl text-gray-600 font-light leading-1.3\">\n    <a href=\"https://www.cloudflare.com/5xx-error-landing?utm_source=errorcode_524&utm_campaign=div-kool-98.app.n8n.cloud\" target=\"_blank\" rel=\"noopener noreferrer\">\n    Cloudflare\n    </a>\n  </h3>\n  <span class=\"leading-1.3 text-2xl text-green-success\">Working</span>\n</div>\n\n<div id=\"cf-host-status\" class=\"cf-error-source relative w-1/3 md:w-full py-15 md:p-0 md:py-8 md:text-left md:border-solid md:border-0 md:border-b md:border-gray-400 overflow-hidden float-left md:float-none text-center\">\n  <div class=\"relative mb-10 md:m-0\">\n    \n    <span class=\"cf-icon-server block md:hidden h-20 bg-center bg-no-repeat\"></span>\n    <span class=\"cf-icon-error w-12 h-12 absolute left-1/2 md:left-auto md:right-0 md:top-0 -ml-6 -bottom-4\"></span>\n    \n  </div>\n  <span class=\"md:block w-full truncate\">div-kool-98.app.n8n.cloud</span>\n  <h3 class=\"md:inline-block mt-3 md:mt-0 text-2xl text-gray-600 font-light leading-1.3\">\n    \n    Host\n    \n  </h3>\n  <span class=\"leading-1.3 text-2xl text-red-error\">Error</span>\n</div>\n\n                </div>\n            </div>\n        </div>\n\n        <div class=\"w-240 lg:w-full mx-auto mb-8 lg:px-8\">\n            <div class=\"clearfix\">\n                <div class=\"w-1/2 md:w-full float-left pr-6 md:pb-10 md:pr-0 leading-relaxed\">\n                    <h2 class=\"text-3xl font-normal leading-1.3 mb-4\">What happened?</h2>\n                    <p class=\"mb-2\">The origin web server timed out responding to this request.</p><p>The likely cause is an overloaded background task, database or application, stressing the resources on the host web server.</p>\n                </div>\n                <div class=\"w-1/2 md:w-full float-left leading-relaxed\">\n                    <h2 class=\"text-3xl font-normal leading-1.3 mb-4\">What can I do?</h2>\n                          <h3 class=\"text-15 font-semibold mb-2\">If you're a visitor of this website:</h3>\n      <p class=\"mb-6\">Please try again in a few minutes.</p>\n\n      <h3 class=\"text-15 font-semibold mb-2\">If you're the owner of this website:</h3>\n      <p>Please refer to the <a rel=\"noopener noreferrer\" href=\"https://developers.cloudflare.com/support/troubleshooting/http-status-codes/cloudflare-5xx-errors/error-524/\">Error 524</a> article:</p>\n      <ul class=\"ml-4\">\n        <li>Contact your hosting provider; check for long-running processes or an overloaded web server.</li>\n        <li>Use status polling of large HTTP processes to avoid this error.</li>\n        <li>Run the long-running scripts on a <a rel=\"noopener noreferrer\" href=\"https://developers.cloudflare.com/dns/proxy-status/#dns-only-records\">grey-clouded subdomain</a>.</li>\n        <li>Enterprise customers can <a rel=\"noopener noreferrer\" href=\"https://developers.cloudflare.com/support/troubleshooting/http-status-codes/cloudflare-5xx-errors/error-524/#resolution-on-cloudflare\">increase the timeout setting</a> globally or for specific requests using Cache Rules.</li>\n      </ul>\n                </div>\n            </div>\n        </div>\n\n        <div class=\"cf-error-footer cf-wrapper w-240 lg:w-full py-10 sm:py-4 sm:px-8 mx-auto text-center sm:text-left border-solid border-0 border-t border-gray-300\">\n  <p class=\"text-13\">\n    <span class=\"cf-footer-item sm:block sm:mb-1\">Cloudflare Ray ID: <strong class=\"font-semibold\">9c155081a32895be</strong></span>\n    <span class=\"cf-footer-separator sm:hidden\">&bull;</span>\n    <span id=\"cf-footer-item-ip\" class=\"cf-footer-item hidden sm:block sm:mb-1\">\n      Your IP:\n      <button type=\"button\" id=\"cf-footer-ip-reveal\" class=\"cf-footer-ip-reveal-btn\">Click to reveal</button>\n      <span class=\"hidden\" id=\"cf-footer-ip\">2401:4900:8899:20c6:f019:7c78:fa32:46bb</span>\n      <span class=\"cf-footer-separator sm:hidden\">&bull;</span>\n    </span>\n    <span class=\"cf-footer-item sm:block sm:mb-1\"><span>Performance &amp; security by</span> <a rel=\"noopener noreferrer\" href=\"https://www.cloudflare.com/5xx-error-landing?utm_source=errorcode_524&utm_campaign=div-kool-98.app.n8n.cloud\" id=\"brand_link\" target=\"_blank\">Cloudflare</a></span>\n    \n  </p>\n  <script>(function(){function d(){var b=a.getElementById(\"cf-footer-item-ip\"),c=a.getElementById(\"cf-footer-ip-reveal\");b&&\"classList\"in b&&(b.classList.remove(\"hidden\"),c.addEventListener(\"click\",function(){c.classList.add(\"hidden\");a.getElementById(\"cf-footer-ip\").classList.remove(\"hidden\")}))}var a=document;document.addEventListener&&a.addEventListener(\"DOMContentLoaded\",d)})();</script>\n</div><!-- /.error-footer -->\n\n\n    </div>\n</div>\n</body>\n</html>\n","id":"1","level":"error","message":"n8n webhook failed","timestamp":"2026-01-21T08:08:54.806Z"}
+{"error":"Failed to trigger n8n workflow","level":"error","message":"Proposal trigger failed","timestamp":"2026-01-21T08:08:54.809Z"}
