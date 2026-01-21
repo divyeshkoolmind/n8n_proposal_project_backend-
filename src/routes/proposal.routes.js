@@ -1,6 +1,6 @@
 const express = require("express");
-const { runProposal } = require("../controllers/proposal.controller");
-const { proposalLimiter } = require("../middlewares/rateLimit.middleware");
+const { runProposal } = require("../controllers/proposal.controller.js");
+const { proposalLimiter } = require("../middlewares/ratelimit.middleware.js");
 
 const router = express.Router();
 

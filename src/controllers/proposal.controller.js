@@ -1,5 +1,5 @@
-const { triggerN8nById } = require("../services/n8n.service");
-const logger = require("../utils/logger");
+const { triggerN8nById } = require("../services/n8n.service.js");
+const logger = require("../utils/logger.js");
 
 async function runProposal(req, res) {
   try {

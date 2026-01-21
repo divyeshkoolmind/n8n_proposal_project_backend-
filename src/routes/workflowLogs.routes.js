@@ -1,6 +1,6 @@
 const express = require("express");
 const router = express.Router();
-const { emitWorkflowLog } = require("../../socket");
+const { emitWorkflowLog } = require("../../socket.js");
 
 // In-memory (later DB)
 const workflowLogs = [];

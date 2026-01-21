@@ -2,8 +2,8 @@ require("dotenv").config();
 
 const dotenv = require("dotenv");
 const app = require("./src/app");
-const logger = require("./src/utils/logger");
-const { initSocket } = require("./socket");
+const logger = require("./src/utils/logger.js");
+const { initSocket } = require("./socket.js");
 const http = require("http");
 dotenv.config();
 
